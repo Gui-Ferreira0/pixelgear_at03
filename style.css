@@ -1,0 +1,73 @@
+
+/* Configurações gerais */
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    text-align: center;
+    padding: 20px;
+}
+
+.cabecalho h1 {
+    font-family: "Orbitron", sans-serif;
+    color: #00ff99;
+}
+
+.cabecalho h1 span {
+    color: #ffffff;
+}
+
+/* Links */
+a {
+    color: #00ff99;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* Títulos */
+h1 {
+    color: #00fa21;
+}
+
+h2,
+h3 {
+    color: #00ff99;
+}
+
+/* Imagens dos produtos */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+}
+
+/* Listas */
+ul,
+ol {
+    padding-left: 30px;
+}
+
+/* Seções */
+section {
+    margin-bottom: 30px;
+}
+
+/* Artigos dos produtos */
+article {
+    margin-bottom: 25px;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    margin-top: 30px;
+}
